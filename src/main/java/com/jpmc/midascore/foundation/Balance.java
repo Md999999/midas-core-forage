@@ -1,28 +1,20 @@
 package com.jpmc.midascore.foundation;
 
-import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
-
-@JsonIgnoreProperties(ignoreUnknown = true)
 public class Balance {
     private float amount;
 
-    public Balance() {
-    }
+    public Balance() {}
 
     public Balance(float amount) {
         this.amount = amount;
     }
 
-    public float getAmount() {
-        return amount;
-    }
+    public float getAmount() { return amount; }
+    public void setAmount(float amount) { this.amount = amount; }
 
-    public void setAmount(float amount) {
-        this.amount = amount;
-    }
-
+    // ADD THIS PART:
     @Override
     public String toString() {
-        return "Balance {amount=" + amount + "}";
+        return "Balance[amount=" + amount + "]";
     }
 }
